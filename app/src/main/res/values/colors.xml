@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Modern Minimalist Dark Palette (Amoled friendly) -->
+    <color name="bg_main">#0A0A0A</color>
+    <color name="bg_surface">#161618</color>
+    <color name="bg_card">#1C1C1E</color>
+
+    <color name="primary_accent">#D0BCFF</color>
+    <color name="secondary_accent">#CCC2DC</color>
+    <color name="tertiary_accent">#EFB8C8</color>
+
+    <color name="text_high">#F2F2F7</color>
+    <color name="text_med">#A1A1AA</color>
+    <color name="text_low">#71717A</color>
+
+    <color name="sync_success">#81C784</color>
+    <color name="sync_pending">#9E9E9E</color>
+    <color name="error_state">#F2B8B5</color>
+
+    <!-- Standard colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
