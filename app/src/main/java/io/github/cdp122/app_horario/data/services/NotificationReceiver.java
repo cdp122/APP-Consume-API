@@ -38,7 +38,7 @@ public class NotificationReceiver extends BroadcastReceiver {
                 context, 0, mainIntent, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
 
         NotificationCompat.Builder builder = new NotificationCompat.Builder(context, CHANNEL_ID)
-                .setSmallIcon(R.mipmap.ic_launcher)
+                .setSmallIcon(R.mipmap.ic_horario_launcher)
                 .setContentTitle("¡Próxima clase!")
                 .setContentText("Asignatura '" + asignatura + "' en el aula " + aula)
                 .setPriority(NotificationCompat.PRIORITY_HIGH)

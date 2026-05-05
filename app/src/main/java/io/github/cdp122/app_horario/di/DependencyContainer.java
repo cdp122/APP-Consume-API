@@ -20,7 +20,7 @@ public class DependencyContainer {
     public DependencyContainer(Context context) {
         // SharedPreferences for API URL
         android.content.SharedPreferences prefs = context.getSharedPreferences("horario_prefs", Context.MODE_PRIVATE);
-        String baseUrl = prefs.getString("api_url", "hidden");
+        String baseUrl = prefs.getString("api_url", "http:localhost/5000");
 
         // Database
         appDatabase = Room.databaseBuilder(context.getApplicationContext(), 
