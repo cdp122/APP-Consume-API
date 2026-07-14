@@ -41,6 +41,7 @@ public class HorasViewModel extends ViewModel {
     }
 
     public void deleteHora(Horas hora) {
+        programarAlertaUseCase.cancelar(hora);
         repository.deleteHora(hora);
     }
 

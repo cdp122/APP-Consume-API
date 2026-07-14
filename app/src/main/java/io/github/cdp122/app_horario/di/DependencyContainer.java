@@ -20,7 +20,17 @@ public class DependencyContainer {
     public DependencyContainer(Context context) {
         // SharedPreferences for API URL
         android.content.SharedPreferences prefs = context.getSharedPreferences("horario_prefs", Context.MODE_PRIVATE);
-        String baseUrl = prefs.getString("api_url", "http:localhost/5000");
+        // Usar la misma URL por defecto que en SettingsActivity y asegurar que termine en /
+        String baseUrl = prefs.getString("api_url", "http://localhost:5000/");
+        
+        if (baseUrl != null && !baseUrl.endsWith("/")) {
+            baseUrl += "/";
+        }
+
+        // Si la URL es inválida o localhost sin el formato correcto, corregirla para evitar crashes
+        if (baseUrl == null || baseUrl.trim().isEmpty()) {
+            baseUrl = "http://10.0.2.2:5000/";
+        }
 
         // Database
         appDatabase = Room.databaseBuilder(context.getApplicationContext(), 

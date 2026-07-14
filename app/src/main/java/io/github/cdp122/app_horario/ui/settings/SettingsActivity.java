@@ -12,7 +12,7 @@ public class SettingsActivity extends AppCompatActivity {
     private ActivitySettingsBinding binding;
     private static final String PREFS_NAME = "horario_prefs";
     private static final String KEY_API_URL = "api_url";
-    private static final String DEFAULT_URL = "https://3df6-2801-10-6800-128-00-1ed6.ngrok-free.app/";
+    private static final String DEFAULT_URL = "http://localhost:5000/";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {

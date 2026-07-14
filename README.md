@@ -1,4 +1,4 @@
-# Aplicación de Recordatorio de Horarios — Guía de uso
+# Aplicación de Recordatorio de Horarios V1.0.1 — Guía de uso
 
 Este documento describe, desde la perspectiva del usuario final, el comportamiento de la aplicación. Se enfatiza la experiencia de uso, el flujo de tareas y el enfoque "offline-first" implementado.
 
@@ -39,12 +39,21 @@ Estas medidas aseguran que el usuario pueda trabajar de manera continua y con co
 
 A continuación se incluyen imágenes que ilustran los puntos anteriores. Los archivos ya se encuentran en la carpeta `pictures` del proyecto; los enlaces apuntan a esos ficheros.
 
-- Menú principal: ![Menú Principal](pictures/Men%C3%BA%20Principal.png)
-- Tarjeta de horario (vista detalle): ![Tarjeta Horario](pictures/Tarjeta%20Horario.png)
-- Crear horario (formulario): ![Crear Horario](pictures/Crear%20Horario.png)
-- Editar horario (formulario): ![Editar Horario](pictures/Editar%20Horario.png)
-- Crear hora (acción dentro de un horario): ![Crear Hora](pictures/Crear%20Hora.png)
-- Editar hora (acción dentro de un horario): ![Editar Hora](pictures/Editar%20Hora.png)
-- Tarjeta de hora editada (estado/ejemplo de sincronización): ![Tarjeta Hora Editada](pictures/Tarjeta%20Hora%20Editada.png)
-- Borrar horario (confirmación de eliminación): ![Borrar Horario](pictures/Borrar%20Horario.png)
-- Eliminar hora (confirmación de eliminación): ![Eliminar Hora](pictures/Eliminar%20Hora.png)
+- Menú principal: 
+![Menú Principal](pictures/Men%C3%BA%20Principal.png)
+- Tarjeta de horario (vista detalle):
+ ![Tarjeta Horario](pictures/Tarjeta%20Horario.png)
+- Crear horario (formulario):
+ ![Crear Horario](pictures/Crear%20Horario.png)
+- Editar horario (formulario):
+ ![Editar Horario](pictures/Editar%20Horario.png)
+- Crear hora (acción dentro de un horario):
+ ![Crear Hora](pictures/Crear%20Hora.png)
+- Editar hora (acción dentro de un horario):
+ ![Editar Hora](pictures/Editar%20Hora.png)
+- Tarjeta de hora editada (estado/ejemplo de sincronización):
+ ![Tarjeta Hora Editada](pictures/Tarjeta%20Hora%20Editada.png)
+- Borrar horario (confirmación de eliminación):
+ ![Borrar Horario](pictures/Borrar%20Horario.png)
+- Eliminar hora (confirmación de eliminación):
+ ![Eliminar Hora](pictures/Eliminar%20Hora.png)
