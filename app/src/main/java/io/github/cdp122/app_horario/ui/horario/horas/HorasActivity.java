@@ -131,14 +131,14 @@ public class HorasActivity extends AppCompatActivity implements HoraAdapter.OnHo
             dialogBinding.btnHoraFin.setText(horaToEdit.getHoraFin());
             dialogBinding.spDia.setSelection(horaToEdit.getNumDia());
         } else {
-            // Valores por defecto: Hora actual + 6 mins y Día actual
+            // Valores por defecto: Hora actual + 11 mins y Día actual
             Calendar calendar = Calendar.getInstance();
             int diaActual = calendar.get(Calendar.DAY_OF_WEEK); // Domingo=1, Lunes=2...
             // Convertir a nuestro formato (Lunes=0, Martes=1...)
             int diaConvertido = (diaActual == Calendar.SUNDAY) ? 6 : diaActual - 2;
             dialogBinding.spDia.setSelection(diaConvertido);
 
-            calendar.add(Calendar.MINUTE, 6);
+            calendar.add(Calendar.MINUTE, 11);
             String timeDefault = String.format(Locale.getDefault(), "%02d:%02d", 
                     calendar.get(Calendar.HOUR_OF_DAY), calendar.get(Calendar.MINUTE));
             dialogBinding.btnHoraInicio.setText(timeDefault);

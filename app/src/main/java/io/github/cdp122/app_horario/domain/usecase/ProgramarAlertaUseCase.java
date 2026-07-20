@@ -106,7 +106,10 @@ public class ProgramarAlertaUseCase {
             today.set(Calendar.MINUTE, timePart.get(Calendar.MINUTE));
             today.set(Calendar.SECOND, 0);
             today.set(Calendar.MILLISECOND, 0);
-            
+
+            // Restar 10 minutos para el aviso previo
+            today.add(java.util.Calendar.MINUTE, -10);
+
             // Calcular días hasta el próximo día de la semana objetivo
             int currentDay = today.get(Calendar.DAY_OF_WEEK);
             int daysUntilTarget = calendarDay - currentDay;

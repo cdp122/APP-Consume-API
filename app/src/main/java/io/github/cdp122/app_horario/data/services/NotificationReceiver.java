@@ -104,8 +104,8 @@ public class NotificationReceiver extends BroadcastReceiver {
             target.set(java.util.Calendar.SECOND, 0);
             target.set(java.util.Calendar.MILLISECOND, 0);
             
-            // Restar 5 minutos para el aviso previo
-            target.add(java.util.Calendar.MINUTE, -5);
+            // Restar 10 minutos para el aviso previo
+            target.add(java.util.Calendar.MINUTE, -10);
 
             // Encontrar la próxima ocurrencia (debe ser en 7 días exactos)
             int currentDay = target.get(java.util.Calendar.DAY_OF_WEEK);
